@@ -1,0 +1,13 @@
+LICENSE - GENERIC SCI-FI SPRITE PACK (FREE)
+
+You may:
+  + Use these sprites in unlimited personal and commercial projects
+    (games, apps, videos, streams, prototypes, game jams).
+  + Edit, recolor, resize and combine them.
+  + Credit is appreciated but not required.
+
+You may NOT:
+  - Resell, re-upload or redistribute the sprites (original or edited)
+    as an asset pack, sprite collection or stock resource.
+  - Claim the sprites as your own original artwork.
+  - Use them in NFTs or to train AI models.
